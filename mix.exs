@@ -48,7 +48,7 @@ defmodule EctoDoctor.MixProject do
       {:excoveralls, "0.18.5", only: :test},
       {:faker, "0.19.0", only: :test},
       {:myxql, "0.9.0", only: :test},
-      {:ecto_sqlite3, "0.26.0", only: :test}
+      {:ecto_sqlite3, "0.27.0", only: :test}
     ]
   end
 
